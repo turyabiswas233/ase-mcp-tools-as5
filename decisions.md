@@ -1,13 +1,20 @@
 # Decisions: Assignment 5
 
-Name:
-Roll:
-Repository URL:
+Name: Turya Bisaws
+Roll: 1507
+Repository URL: https://github.com/turyabiswas233/ase-mcp-tools-as5
 
 ## My card
 
 ```
-paste the output of: python -m scenario <your roll>
+Roll 1507
+  Client:          nightly_script
+                   A script that runs every night with no person watching. It cannot be updated when you change your tools. Runs over stdio.
+  Constraint:      read_only
+                   No tool may change any data. Not even for faculty.
+  Token budget:    500 tokens per tool result
+  Rate limit:      30 calls per minute (HTTP only)
+  Personal notice: IIT-2026-207  (your server must be able to find it)
 ```
 
 ## Decisions (one page at most)
